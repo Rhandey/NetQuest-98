@@ -22,3 +22,9 @@ This package removes the personal default login, replacing it with `guest@sympat
 - `.nojekyll`: static hosting marker.
 
 To update, upload a fresh clean `index.html` to the same repository. Keep your private workstation exports separately.
+
+## Archive update
+Added the July 18, 1995 St. Anthony’s correspondence to both existing articles. The supplied scan is embedded offline, cropped to omit contact information and handwritten signature. Verify publication permission before hosting publicly.
+
+## Detective edition
+30 original cases, a persistent casebook and optional desktop adventures. Keep your existing GitHub Pages URL and replace index.html. Back up your personal workstation first; do not upload saved personal copies.
